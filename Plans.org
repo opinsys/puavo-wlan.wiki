@@ -1,0 +1,40 @@
+* AP Development Tasks [11%]
+
+** DONE Update hostapd
+Now following the version packaged in Trusty (currently 2.1-0ubuntu1.3).
+
+** TODO Rewrite in Ruby
+
+** TODO Add support statistics reporting
+
+** TODO Add support event reporting
+- Interface added/removed
+- ASSOC/DISASSOC
+
+** TODO Add GUI applet
+Display basic statistics and status (the number of connected stations,
+tx/rx data counters, etc.)
+
+** TODO Add support for dynamic remote control
+Support for setting channel, transmit power, ESSIDs, passwords,
+supported rates, etc.
+
+** TODO Integrate with autopoweroff
+Automatic shutdown should be disabled if hostapd has associated
+stations.
+
+** TODO Experiment frequency band steering
+That is, send 802.11n stations to 5GHz band and leave 2.4GHz band to
+legacy stations. This probably requires changes to hostapd itself.
+
+** TODO Write a driver for new Mediatek's chips
+High risk, high reward. All the building blocks are there: vendor
+driver + kernel driver for a sibling chip, but really difficult to give
+any time estimates.
+
+** TODO Test DFS
+- Might need hostapd >= 2.1
+
+** TODO Add Puavo integration for OpenWRT
+Basically package puavo-wlanap for OpenWRT. Puavo-wlanap should
+configure and control the accesspoint just like in our images.
