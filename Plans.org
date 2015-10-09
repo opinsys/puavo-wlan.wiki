@@ -1,13 +1,16 @@
-* AP Development Tasks [11%]
-
+* AP Development Tasks [8%]
 ** DONE Update hostapd
 Now following the version packaged in Trusty (currently 2.1-0ubuntu1.3).
 
 ** TODO Rewrite in Ruby
 
-** TODO Add support statistics reporting
+** TODO Try different tunneling techniques
+- vxlan
+  - requires kernel 3.7+ and iproute2
 
-** TODO Add support event reporting
+** TODO Add support for statistics reporting
+
+** TODO Add support for event reporting
 - Interface added/removed
 - ASSOC/DISASSOC
 
